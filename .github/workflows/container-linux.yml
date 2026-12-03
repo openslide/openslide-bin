@@ -31,7 +31,7 @@ jobs:
       - name: Install dependencies
         run: |
           sudo apt-get update
-          sudo apt-get -y install qemu-user-static
+          sudo apt-get -y install qemu-user-binfmt
       - name: Check out repository
         uses: actions/checkout@v7
       - name: Build container
